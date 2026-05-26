@@ -60,3 +60,7 @@ Sessions and refresh tokens live in Redis — see [session-lifecycle.md](./sessi
 - 99.5% of `/oauth/token` requests under 100ms (p99).
 - 99.9% of `/users/{id}` requests under 50ms (p99).
 - 99.95% uptime monthly.
+
+## Rate limiting
+
+`/oauth/token` is rate-limited to 10 req/min per client-ip. Exceeding returns 429.
