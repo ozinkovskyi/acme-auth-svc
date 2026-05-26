@@ -1,7 +1,7 @@
 openapi: 3.1.0
 info:
   title: Acme Auth Service
-  version: 2.1.0
+  version: 2.2.0
   description: Internal OAuth2 + session management. NOT exposed publicly — only the api-gateway and trusted internal services call this.
 servers:
   - url: http://acme-auth-svc.internal:4001
